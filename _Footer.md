@@ -1,1 +1,1 @@
-lllllllll
+[Home](https://github.com/ImMaury/AdvancedBugReporter/wiki) | Copyright © 2016 ImMaury
