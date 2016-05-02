@@ -1,1 +1,1 @@
-[Home](https://github.com/ImMaury/AdvancedBugReporter/wiki) | Copyright © 2016 ImMaury
+[Home](https://github.com/ImMaury/AdvancedBugReporter/wiki) | [Commands](https://github.com/ImMaury/AdvancedBugReporter/wiki) | [Permissions](https://github.com/ImMaury/AdvancedBugReporter/wiki)
