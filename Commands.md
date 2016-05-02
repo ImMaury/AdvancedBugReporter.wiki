@@ -1,9 +1,11 @@
+N.B. **bold parameters** are obligatory.
+
 | Command | Parameters | Description | 
 | --- |  --- | --- |
-| /reportbug | [text] |Sends a new bug report | 
+| /reportbug | **[text]** |Sends a new bug report | 
 | /reportlist | | Shows stored bug reports |
-| /reportdel | [selector] [value1] [value2] [...] | Deletes bug reports by a selector |
-| /reporttp | [ID] | Teleports to a bug report's location |
+| /reportdel | **[selector]** **[value1]** [value2] [...] | Deletes bug reports by a selector |
+| /reporttp | **[ID]** | Teleports to a bug report's location |
 | /reporthelp |  | Shows useful information about the plugin |
 
 ## Available selectors
