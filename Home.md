@@ -1,4 +1,4 @@
-## Welcome to the Advanced BugReport wiki!
+## Welcome to the Advanced BugReporter wiki!
 Here you can find useful information about Advanced BugReporters and its features. Use the sidebar to the right or the quick links below to navigate through the wiki's pages.
 
 ### Contributing
