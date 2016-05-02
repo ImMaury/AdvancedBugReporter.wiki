@@ -12,5 +12,5 @@ N.B. **bold parameters** are obligatory.
 
 | Selector | Description | 
 | --- |  --- | --- |
-| id | Selects report by ID. IDs are identification numbers shown in brackets by the command /reportlist  | 
+| id | Selects a report by ID. IDs are identification numbers shown in brackets by the command /reportlist  | 
 | player | Selects report(s) by player name |
