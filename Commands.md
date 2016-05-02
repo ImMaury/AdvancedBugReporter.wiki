@@ -3,8 +3,8 @@ N.B. **bold parameters** are obligatory.
 | Command | Parameters | Description | Example |
 | --- |  --- | --- | --- |
 | /reportbug | **[text]** |Sends a new bug report | /reportbug The server is laggy! |
-| /reportlist | | Shows stored bug reports |
-| /reportdel | **[selector]** **[value1]** [value2] [...] | Deletes bug reports by a selector | /reportdel player Im_Maury |
+| /reportlist | | Shows stored bug report(s) |
+| /reportdel | **[selector]** **[value1]** [value2] [...] | Deletes bug report(s) by a selector | /reportdel player Im_Maury |
 | /reporttp | **[ID]** | Teleports to a bug report's location | /reporttp 3 |
 | /reporthelp |  | Shows useful information about the plugin |
 
