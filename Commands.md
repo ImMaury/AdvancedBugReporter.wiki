@@ -1,8 +1,8 @@
 N.B. **bold parameters** are obligatory.
 
-| Command | Parameters | Description | 
-| --- |  --- | --- |
-| /reportbug | **[text]** |Sends a new bug report | 
+| Command | Parameters | Description | Example |
+| --- |  --- | --- | --- |
+| /reportbug | **[text]** |Sends a new bug report | /reportbug The server is laggy! |
 | /reportlist | | Shows stored bug reports |
 | /reportdel | **[selector]** **[value1]** [value2] [...] | Deletes bug reports by a selector |
 | /reporttp | **[ID]** | Teleports to a bug report's location |
