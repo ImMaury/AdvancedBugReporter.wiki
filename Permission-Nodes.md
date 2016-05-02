@@ -1,3 +1,5 @@
+N.B. none of these permissions is applied by default to normal users. OPs have all of them by default. 
+
 ## Command permissions
 
 | Permission node | Command |
