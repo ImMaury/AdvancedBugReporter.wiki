@@ -2,10 +2,10 @@ N.B. **bold parameters** are obligatory.
 
 | Command | Parameters | Description | Example |
 | --- |  --- | --- | --- |
-| /reportbug | **[text]** |Sends a new bug report | /reportbug The server is laggy! |
+| /reportbug | **text** |Sends a new bug report | /reportbug The server is laggy! |
 | /reportlist | | Shows stored bug report(s) |
-| /reportdel | **[selector]** [value1] [value2] [...] | Deletes bug report(s) by a selector | /reportdel id 0 1 2 3 |
-| /reporttp | **[ID]** | Teleports to a bug report's location | /reporttp 1 |
+| /reportdel | **selector**, value1, value2, ... | Deletes bug report(s) by a selector | /reportdel id 0 1 2 3 |
+| /reporttp | **ID** | Teleports to a bug report's location | /reporttp 1 |
 | /reporthelp |  | Shows useful information about the plugin |
 
 ## Available selectors
