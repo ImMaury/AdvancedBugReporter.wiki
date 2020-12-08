@@ -11,7 +11,7 @@ N.B. **bold parameters** are obligatory.
 ## Available selectors
 
 | Selector | Description | 
-| --- |  --- | --- |
+| --- |  --- |
 | id | Selects a report by ID. IDs are unambiguous identification numbers shown by the command /reportlist in brackets, preceded by an asterisk. The first report always has ID "0"  | 
 | player | Selects report(s) by player name |
 | all | Selects all reports |
